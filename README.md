@@ -1,2 +1,2 @@
-# data-engineering-zoomcamp
+# DOCKER-WORKSHOP
 Workshop Codespaces
